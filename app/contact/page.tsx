@@ -15,7 +15,7 @@ const Contact = () => {
       <div className="flex sm:flex-row flex-col justify-evenly items-center gap-6 mb-8 mx-auto">
         <a
           href="mailto:gustavoangelo06@hotmail.com"
-          className="flex items-center gap-2 text-lg sm:text-xl text-blue-600 hover:text-blue-800 transition"
+          className="flex items-center gap-2 text-lg sm:text-xl text-blue-600 hover:text-blue-800 transition border border-blue-600 hover:border-blue-800 rounded-lg px-4 py-2 bg-white shadow-md hover:shadow-lg"
         >
           <FiMail /> gustavoangelo06@hotmail.com
         </a>
